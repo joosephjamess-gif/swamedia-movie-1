@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwaMedia Gateway</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex flex-col items-center justify-center min-h-screen p-6">
+
+  <!-- Intro -->
+  <div class="text-center mb-10">
+    <h1 class="text-4xl font-extrabold mb-4 text-yellow-400">SwaMedia 🎬</h1>
+    <p class="text-lg text-gray-300">
+      Karibu <span class="font-semibold text-white">SwaMedia</span> – Nyumbani pa filamu bora zaidi!
+    </p>
+  </div>
+
+  <!-- Description -->
+  <div class="max-w-md text-center bg-gray-800 p-6 rounded-2xl shadow-lg mb-8">
+    <p class="text-base leading-relaxed">
+      🎥 Pata <span class="font-semibold text-yellow-400">movie za kibingo</span> na 
+      <span class="font-semibold text-yellow-400">miendelezo kila siku</span> 💥<br><br>
+      Pia furahia <span class="font-semibold text-yellow-400">movie zilizotafsiriwa</span> 
+      kwa Kiswahili na zile zilizochambuliwa na <span class="font-semibold text-yellow-400">madj bora Tanzania</span>.
+    </p>
+  </div>
+
+  <!-- Buttons -->
+  <div class="flex flex-col items-center gap-4">
+    <a href="https://whatsapp.com/channel/0029Vb6sExm9RZAYWfMqKJ1K" 
+       class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105">
+      📱 Jiunge na WhatsApp Channel
+    </a>
+
+    <a href="https://shorturl.at/p6lOx" 
+       class="flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105">
+      <img src="https://shorturl.at/p6lOx" alt="App Icon" class="w-6 h-6 rounded-md">
+      📥 Download App ya SwaMedia
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-10 text-gray-500 text-sm">
+    <p>&copy; 2025 SwaMedia. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
